@@ -23,6 +23,8 @@ jobs:
         run: npm install
 
       - name: Build iOS Simulator
-        run: npx eas-cli@latest build --platform ios --profile preview --non-interactive
+        run: |
+  npx eas-cli@latest whoami
+  npx eas-cli@latest build --platform ios --profile preview --non-interactive
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
